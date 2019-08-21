@@ -1,0 +1,1 @@
+Text, Email, Number and Password
